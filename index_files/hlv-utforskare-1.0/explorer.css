@@ -84,7 +84,7 @@ body {
 
 .hlv-dashboard-header h1 {
   margin: 0;
-  color: #005676;
+  color: #6F787E;
   font-size: 30px;
 }
 
@@ -97,17 +97,17 @@ body {
   width: 30px;
   height: 30px;
   padding: 0;
-  border: 1px solid #017ca8;
+  border: 1px solid #019CD7;
   border-radius: 50%;
   background: #fff;
-  color: #005676;
+  color: #6F787E;
   cursor: pointer;
   font: bold 16px "Source Sans Pro", Arial, sans-serif;
 }
 
 .hlv-dashboard-header-actions button:hover,
 .hlv-dashboard-header-actions button:focus {
-  background: #eaf7fb;
+  background: #CCEBF7;
 }
 
 .hlv-dashboard-header p {
@@ -148,14 +148,14 @@ body {
 
 .hlv-dashboard-toolbar button {
   border-color: #019CD7;
-  color: #17637f;
+  color: #6F787E;
   cursor: pointer;
   font-weight: bold;
 }
 
 .hlv-dashboard-toolbar button:hover,
 .hlv-dashboard-toolbar button:focus {
-  background: #eaf7fb;
+  background: #CCEBF7;
 }
 
 .hlv-dashboard-grid {
@@ -176,7 +176,7 @@ body {
 
 .hlv-dashboard-panel h2 {
   margin: 0 0 12px;
-  color: #005676;
+  color: #6F787E;
   font-size: 22px;
 }
 
@@ -258,7 +258,7 @@ body {
 
 .hlv-dashboard-dialog-header h2 {
   margin: 0;
-  color: #005676;
+  color: #6F787E;
 }
 
 .hlv-dashboard-dialog-card p {
@@ -301,12 +301,12 @@ body {
 
 .hlv-dashboard-guide-marker {
   fill: #fff;
-  stroke: #005676;
+  stroke: #6F787E;
   stroke-width: 2;
 }
 
 .hlv-dashboard-guide-number {
-  fill: #005676;
+  fill: #6F787E;
   font: bold 12px Arial, sans-serif;
   text-anchor: middle;
 }
@@ -333,7 +333,7 @@ body {
 
 .hlv-dashboard-export-header h2 {
   margin: 0;
-  color: #005676;
+  color: #6F787E;
 }
 
 #hlv-dashboard-export-close {
@@ -374,7 +374,7 @@ body {
 
 .hlv-dashboard-export-topic summary {
   padding: 8px 10px;
-  color: #005676;
+  color: #6F787E;
   cursor: pointer;
   font-weight: bold;
 }
@@ -395,7 +395,7 @@ body {
 
 .hlv-dashboard-export-card legend {
   padding: 0 5px;
-  color: #005676;
+  color: #6F787E;
   font-weight: bold;
 }
 
@@ -427,9 +427,9 @@ body {
 }
 
 .hlv-dashboard-export-actions button.primary {
-  border-color: #017ca8;
-  background: #017ca8;
-  color: #fff;
+  border-color: #019CD7;
+  background: #019CD7;
+  color: #1d2730;
   font-weight: bold;
 }
 
