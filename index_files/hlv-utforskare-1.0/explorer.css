@@ -35,7 +35,7 @@ body {
 }
 
 #hlv-app-nav button.active {
-  background: #019CD7;
+  background: #B81867;
   color: #fff;
 }
 
@@ -97,7 +97,7 @@ body {
   width: 30px;
   height: 30px;
   padding: 0;
-  border: 1px solid #019CD7;
+  border: 1px solid #B81867;
   border-radius: 50%;
   background: #fff;
   color: #6F787E;
@@ -107,7 +107,7 @@ body {
 
 .hlv-dashboard-header-actions button:hover,
 .hlv-dashboard-header-actions button:focus {
-  background: #CCEBF7;
+  background: #F4DCE8;
 }
 
 .hlv-dashboard-header p {
@@ -147,7 +147,7 @@ body {
 }
 
 .hlv-dashboard-toolbar button {
-  border-color: #019CD7;
+  border-color: #B81867;
   color: #6F787E;
   cursor: pointer;
   font-weight: bold;
@@ -155,7 +155,7 @@ body {
 
 .hlv-dashboard-toolbar button:hover,
 .hlv-dashboard-toolbar button:focus {
-  background: #CCEBF7;
+  background: #F4DCE8;
 }
 
 .hlv-dashboard-grid {
@@ -427,9 +427,9 @@ body {
 }
 
 .hlv-dashboard-export-actions button.primary {
-  border-color: #019CD7;
-  background: #019CD7;
-  color: #1d2730;
+  border-color: #B81867;
+  background: #B81867;
+  color: #fff;
   font-weight: bold;
 }
 
